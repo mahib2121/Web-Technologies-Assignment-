@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+.contact-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgb(247, 135, 202); /* Soft mint shade */
+    border: 2px solid rgb(150, 220, 150);
+    padding: 15px;
+    width: 160px;
+    z-index: 999;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+.contact-widget:hover {
+    background-color: rgb(31, 239, 187);
+}
+
+
+.contact-widget a {
+    text-decoration: none;
+    color: rgb(3, 17, 3);
+    font-weight: bold;
+}

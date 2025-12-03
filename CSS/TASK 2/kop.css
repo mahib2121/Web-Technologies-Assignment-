@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+.section {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Blue theme using RGB (no # codes) */
+#about {
+    background-color: rgb(180, 210, 255);   /* light blue */
+}
+
+#education {
+    background-color: rgb(140, 180, 240);   /* medium light blue */
+}
+
+#hobbies {
+    background-color: rgb(100, 150, 220);   /* medium blue */
+}
+
+hr {
+    border: none;
+    height: 5px;
+    background-color: rgb(70, 120, 200);    /* deep blue */
+    width: 80%;
+    margin: auto;
+}
