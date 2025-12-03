@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>University Admission Form</title>
+</head>
+
+<body>
+
+    <h2>University Admission Form</h2>
+
+    <form>
+        <fieldset>
+            <h2>Personal Information</h2>
+            <label>Full Name:</label><br>
+            <input type="text"><br><br>
+            <label>Email:</label><br>
+            <input type="email" required><br><br>
+            <label>Date of Birth:</label><br>
+            <input type="date" required><br><br>
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="male" required> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other<br><br>
+        </fieldset>
+
+        <br>
+
+
+        <fieldset>
+            <h2>Academic Information</h2>
+            <label>School/College:</label><br>
+            <input type="text" maxlength="50" required><br><br>
+
+            <label>Grade/Result:</label><br>
+            <input type="text" maxlength="10" required><br><br>
+
+            <label>Preferred Department:</label><br>
+            <select required>
+                <option value="">Select</option>
+                <option>Computer Science</option>
+                <option>Electrical Engineering</option>
+                <option>Business Administration</option>
+                <option>Biotechnology</option>
+            </select><br><br>
+
+            <label>Interests:</label><br>
+            <input type="checkbox" value="sports"> Sports
+            <input type="checkbox" value="music"> Music
+            <input type="checkbox" value="art"> Art
+            <input type="checkbox" value="coding"> Coding<br><br>
+        </fieldset>
+
+        <br>
+
+
+        <fieldset>
+            <h2>upload Document</h2>
+
+            <label>Upload Transcript:</label><br>
+            <input type="file" required><br><br>
+
+            <label>Upload Photo:</label><br>
+            <input type="file" required><br><br>
+        </fieldset>
+
+        <br>
+
+
+        <button type="submit">Submit</button>
+        <button type="delete">Delete</button>
+
+    </form>
+
+</body>
+
+</html>
