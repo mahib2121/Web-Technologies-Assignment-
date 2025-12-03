@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal Signup</title>
+</head>
+
+<body>
+
+    <h2>Student Portal Signup</h2>
+
+    <form id="signupForm">
+
+        <label>Full Name:</label><br>
+        <input type="text" id="name">
+        <div class="error" id="nameError"></div><br>
+
+        <label>Email:</label><br>
+        <input type="text" id="email">
+        <div class="error" id="emailError"></div><br>
+
+        <label>Password:</label><br>
+        <input type="password" id="password">
+        <div class="error" id="passwordError"></div><br>
+
+        <label>Confirm Password:</label><br>
+        <input type="password" id="confirmPassword">
+        <div class="error" id="confirmError"></div><br>
+
+        <label>Phone Number:</label><br>
+        <input type="text" id="phone">
+        <div class="error" id="phoneError"></div><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="successMessage" class="success"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
